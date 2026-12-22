@@ -1,0 +1,10 @@
+streamlit>=1.48
+sentence-transformers
+faiss-cpu
+pypdf
+ollama>=0.5
+numpy
+requests
+pytesseract
+pillow
+pypdfium2
