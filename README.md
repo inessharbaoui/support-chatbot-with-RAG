@@ -1,4 +1,4 @@
-﻿# NLP_chatbot_InesHabaroui
+﻿# Customer Support Chatbot
 
 HP Instant Ink support chatbot (RAG + local or cloud LLM).
 
